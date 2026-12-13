@@ -507,6 +507,82 @@
       "sourceDirUrl": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/lerobot/",
       "markdownPath": "community/lerobot/SKILL.md",
       "upstreamName": "lerobot"
+    },
+    {
+      "slug": "isaaclab-environments",
+      "title": "Isaac Lab environments",
+      "summary": "Creates and registers Isaac Lab robot tasks, manager-based by default, and checks that a small batch can reset and step.",
+      "tags": [
+        "Robotics",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "The Isaac Lab Project Developers",
+      "authorUrl": "https://github.com/isaac-sim/IsaacLab",
+      "license": "BSD-3-Clause",
+      "githubUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/create-environments/SKILL.md",
+      "repoUrl": "https://github.com/isaac-sim/IsaacLab",
+      "rawUrl": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/skills/user/create-environments/SKILL.md",
+      "sourceDirUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/create-environments/",
+      "markdownPath": "community/isaaclab-environments/SKILL.md",
+      "upstreamName": "isaaclab-building-environments"
+    },
+    {
+      "slug": "isaaclab-sensors-actuators",
+      "title": "Isaac Lab sensors and actuators",
+      "summary": "Adds cameras, contact sensors, IMUs, and actuator models to an Isaac Lab task, then checks the data shape before training.",
+      "tags": [
+        "Robotics",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "The Isaac Lab Project Developers",
+      "authorUrl": "https://github.com/isaac-sim/IsaacLab",
+      "license": "BSD-3-Clause",
+      "githubUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/use-sensors-actuators/SKILL.md",
+      "repoUrl": "https://github.com/isaac-sim/IsaacLab",
+      "rawUrl": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/skills/user/use-sensors-actuators/SKILL.md",
+      "sourceDirUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/use-sensors-actuators/",
+      "markdownPath": "community/isaaclab-sensors-actuators/SKILL.md",
+      "upstreamName": "isaaclab-using-sensors-actuators"
+    },
+    {
+      "slug": "isaaclab-manipulation",
+      "title": "Isaac Lab manipulation tasks",
+      "summary": "Stages a manipulation task through scene, reset, action, and reward gates for reach, grasp, lift, and place.",
+      "tags": [
+        "Robotics",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "The Isaac Lab Project Developers",
+      "authorUrl": "https://github.com/isaac-sim/IsaacLab",
+      "license": "BSD-3-Clause",
+      "githubUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/plan-manipulation-tasks/SKILL.md",
+      "repoUrl": "https://github.com/isaac-sim/IsaacLab",
+      "rawUrl": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/skills/user/plan-manipulation-tasks/SKILL.md",
+      "sourceDirUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/plan-manipulation-tasks/",
+      "markdownPath": "community/isaaclab-manipulation/SKILL.md",
+      "upstreamName": "isaaclab-planning-manipulation-tasks"
+    },
+    {
+      "slug": "isaaclab-train-rl",
+      "title": "Isaac Lab RL training",
+      "summary": "Wires an Isaac Lab task to an RL library, runs a small training smoke test, and records the exact command that reproduces it.",
+      "tags": [
+        "Robotics",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "The Isaac Lab Project Developers",
+      "authorUrl": "https://github.com/isaac-sim/IsaacLab",
+      "license": "BSD-3-Clause",
+      "githubUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/train-rl-agents/SKILL.md",
+      "repoUrl": "https://github.com/isaac-sim/IsaacLab",
+      "rawUrl": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/skills/user/train-rl-agents/SKILL.md",
+      "sourceDirUrl": "https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/train-rl-agents/",
+      "markdownPath": "community/isaaclab-train-rl/SKILL.md",
+      "upstreamName": "isaaclab-training-rl-agents"
     }
   ]
 }

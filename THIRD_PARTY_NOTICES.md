@@ -74,6 +74,18 @@ Repository: https://github.com/donghuixin/low-power-iot-hardware-design
 
 - `community/low-power-iot/SKILL.md` — https://github.com/donghuixin/low-power-iot-hardware-design/blob/main/SKILL.md
 
+## BSD-3-Clause — Copyright (c) 2022-2026, The Isaac Lab Project Developers
+
+Repository: https://github.com/isaac-sim/IsaacLab
+License: https://github.com/isaac-sim/IsaacLab/blob/main/LICENSE
+
+Redistribution of these unmodified `SKILL.md` files is permitted under the BSD-3-Clause terms in that license, including retention of the copyright notice. The project name is not used here to endorse a product.
+
+- `community/isaaclab-environments/SKILL.md` — https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/create-environments/SKILL.md
+- `community/isaaclab-sensors-actuators/SKILL.md` — https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/use-sensors-actuators/SKILL.md
+- `community/isaaclab-manipulation/SKILL.md` — https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/plan-manipulation-tasks/SKILL.md
+- `community/isaaclab-train-rl/SKILL.md` — https://github.com/isaac-sim/IsaacLab/blob/main/skills/user/train-rl-agents/SKILL.md
+
 ## Apache-2.0 — Google DeepMind, MuJoCo
 
 Repository: https://github.com/google-deepmind/mujoco
