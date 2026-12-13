@@ -36,7 +36,7 @@ If the skill tells the agent to run a script, clone the upstream repository. Thi
 2. Add an object to the `skills` array in [`data/skills.json`](data/skills.json) with `origin` set to `"in-house"`, a `markdownPath`, tags from the discipline list, and GitHub URLs.
 3. Run `npm run check && npm run build`.
 
-Tags in use: PCB, Mechanical, FEA, CAD, Manufacturing, Embedded, Simulation, Test, GD&T, Datasheets. Add a new tag in both `data/skills.json` and `src/lib/catalog.ts` if a skill needs one that is not listed.
+Tags in use: PCB, Mechanical, FEA, CAD, Manufacturing, Embedded, Robotics, Simulation, Test, GD&T, Datasheets. Add a new tag in both `data/skills.json` and `src/lib/catalog.ts` if a skill needs one that is not listed.
 
 ## Add a community skill
 

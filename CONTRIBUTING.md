@@ -10,7 +10,7 @@ In-house skills are written by Deepak / meche.ai.
 2. Add a metadata entry to `data/skills.json`:
    - `origin`: `"in-house"`
    - `markdownPath`: `skills/<slug>/SKILL.md`
-   - `tags`: one or more of PCB, Mechanical, FEA, CAD, Manufacturing, Embedded, Simulation, Test, GD&T, Datasheets
+   - `tags`: one or more of PCB, Mechanical, FEA, CAD, Manufacturing, Embedded, Robotics, Simulation, Test, GD&T, Datasheets
    - `githubUrl`, `repoUrl`, `rawUrl`, `sourceDirUrl`
 3. Run `npm run check && npm run build`.
 

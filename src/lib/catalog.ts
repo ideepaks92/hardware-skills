@@ -7,6 +7,7 @@ export const DISCIPLINES = [
   'CAD',
   'Manufacturing',
   'Embedded',
+  'Robotics',
   'Simulation',
   'Test',
   'GD&T',

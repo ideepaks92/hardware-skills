@@ -74,6 +74,23 @@ Repository: https://github.com/donghuixin/low-power-iot-hardware-design
 
 - `community/low-power-iot/SKILL.md` — https://github.com/donghuixin/low-power-iot-hardware-design/blob/main/SKILL.md
 
+## Apache-2.0 — Google DeepMind, MuJoCo
+
+Repository: https://github.com/google-deepmind/mujoco
+License: https://github.com/google-deepmind/mujoco/blob/main/LICENSE
+
+The skill frontmatter names the publisher as Google. The upstream license file is the Apache 2.0 grant.
+
+- `community/mujoco-spec-editing/SKILL.md` — https://github.com/google-deepmind/mujoco/blob/main/doc/skills/spec_editing/SKILL.md
+
+## Apache-2.0 — Copyright 2026 robotics-agent-skills contributors
+
+Repository: https://github.com/arpitg1304/robotics-agent-skills
+License: https://github.com/arpitg1304/robotics-agent-skills/blob/main/LICENSE
+
+- `community/ros2/SKILL.md` — https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/ros2/SKILL.md
+- `community/lerobot/SKILL.md` — https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/lerobot/SKILL.md
+
 ## Apache-2.0 — mitsuhiko/agent-stuff
 
 Repository: https://github.com/mitsuhiko/agent-stuff

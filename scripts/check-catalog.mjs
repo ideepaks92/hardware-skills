@@ -9,6 +9,7 @@ const disciplines = new Set([
   'CAD',
   'Manufacturing',
   'Embedded',
+  'Robotics',
   'Simulation',
   'Test',
   'GD&T',
