@@ -1,0 +1,177 @@
+---
+import Base from '../layouts/Base.astro';
+import SkillActions from '../components/SkillActions.astro';
+import { DISCIPLINES, loadSkills, originLabel, searchText } from '../lib/catalog';
+
+const skills = loadSkills();
+const inHouse = skills.filter((skill) => skill.origin === 'in-house');
+const community = skills.filter((skill) => skill.origin === 'community');
+const description =
+  'A browsable library of AI agent skills for hardware engineers: PCB, mechanical design, FEA, CAD, manufacturing, and test.';
+---
+
+<Base title="Hardware AI Skills" description={description}>
+  <main id="content">
+    <section class="wrap hero">
+      <div>
+        <p class="kicker">Agent skills for hardware engineering</p>
+        <h1>Drop a skill into the chat. Keep the judgment on the bench.</h1>
+        <p class="lede">
+          Hardware AI Skills is a public library of <code>SKILL.md</code> files for mechanical, electrical, manufacturing, and simulation work.
+          Copy one into Claude, ChatGPT, or Cursor. The in-house set is from <a href="https://meche.ai">meche.ai</a>.
+        </p>
+      </div>
+      <figure class="plate">
+        <svg viewBox="0 0 240 150" fill="none" aria-hidden="true">
+          <rect x="28" y="22" width="160" height="86" stroke="currentColor" stroke-width="1.4" />
+          <circle cx="48" cy="42" r="6" stroke="currentColor" />
+          <circle cx="168" cy="42" r="6" stroke="currentColor" />
+          <circle cx="48" cy="88" r="6" stroke="currentColor" />
+          <circle cx="168" cy="88" r="6" stroke="currentColor" />
+          <rect x="78" y="48" width="52" height="34" stroke="#c4622d" stroke-width="1.3" />
+          <path d="M28 128h160" stroke="currentColor" stroke-width="1" />
+          <path d="M28 122v12M188 122v12" stroke="currentColor" stroke-width="1" />
+          <text x="92" y="144" fill="#5e6b7a" font-family="IBM Plex Mono, monospace" font-size="9">160</text>
+        </svg>
+        <figcaption>Sheet 01 · skills.meche.ai</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap controls" aria-label="Filter skills">
+      <div class="search-block">
+        <label for="search">Find</label>
+        <input id="search" type="search" placeholder="PCB review, GD&T, CadQuery, fatigue…" autocomplete="off" />
+        <span id="result-count">{skills.length} skills</span>
+      </div>
+      <div class="filters" role="group" aria-label="Source">
+        <button type="button" class="chip origin-chip" data-origin-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip origin-chip" data-origin-filter="in-house" aria-pressed="false">In-house</button>
+        <button type="button" class="chip origin-chip" data-origin-filter="community" aria-pressed="false">Community</button>
+      </div>
+      <div class="filters" role="group" aria-label="Discipline">
+        {
+          DISCIPLINES.map((tag) => (
+            <button type="button" class="chip" data-tag-filter={tag} aria-pressed="false">
+              {tag}
+            </button>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="wrap catalog" id="catalog">
+      <div class="group-label" data-group="in-house">
+        <h2>From meche.ai</h2>
+        <p>Written by Deepak for hardware work.</p>
+      </div>
+      {
+        inHouse.map((skill) => (
+          <article
+            class="card card-inhouse"
+            data-skill
+            data-origin={skill.origin}
+            data-tags={skill.tags.join(',')}
+            data-search={searchText(skill)}
+          >
+            <div class="card-top">
+              <span class="badge">{originLabel(skill.origin)}</span>
+              <div class="tag-row">
+                {skill.tags.map((tag) => (
+                  <span class="tag">{tag}</span>
+                ))}
+              </div>
+            </div>
+            <h3>
+              <a href={`/skills/${skill.slug}/`}>{skill.title}</a>
+            </h3>
+            <p class="summary">{skill.summary}</p>
+            <div class="card-meta">
+              <a href={skill.authorUrl}>{skill.author}</a>
+              <span>{skill.license}</span>
+            </div>
+            <SkillActions slug={skill.slug} githubUrl={skill.githubUrl} rawUrl={skill.rawUrl} />
+          </article>
+        ))
+      }
+
+      <div class="group-label" data-group="community">
+        <h2>Community</h2>
+        <p>Public skills, copied under their own licenses.</p>
+      </div>
+      {
+        community.map((skill) => (
+          <article
+            class="card"
+            data-skill
+            data-origin={skill.origin}
+            data-tags={skill.tags.join(',')}
+            data-search={searchText(skill)}
+          >
+            <div class="card-top">
+              <span class="badge badge-community">{originLabel(skill.origin)}</span>
+              <div class="tag-row">
+                {skill.tags.map((tag) => (
+                  <span class="tag">{tag}</span>
+                ))}
+              </div>
+            </div>
+            <h3>
+              <a href={`/skills/${skill.slug}/`}>{skill.title}</a>
+            </h3>
+            <p class="summary">{skill.summary}</p>
+            <div class="card-meta">
+              <a href={skill.authorUrl}>{skill.author}</a>
+              <span>{skill.license}</span>
+            </div>
+            <SkillActions slug={skill.slug} githubUrl={skill.githubUrl} rawUrl={skill.rawUrl} />
+          </article>
+        ))
+      }
+      <div class="empty" id="empty" hidden>
+        <h2>No skills match</h2>
+        <p>Clear a filter or try a broader word, such as “board”, “mesh”, or “drawing”.</p>
+      </div>
+    </section>
+
+    <section class="wrap howto" id="how-to">
+      <h2>How to use a skill</h2>
+      <p class="howto-lead">
+        A skill is a markdown file the agent reads before it acts. Copy puts the full <code>SKILL.md</code> on your clipboard. Download saves that same file.
+        Companion scripts and reference notes stay in the upstream repository.
+      </p>
+      <div class="steps">
+        <article class="step">
+          <div class="step-no">01 · Claude</div>
+          <h3>Claude Code and claude.ai</h3>
+          <p>
+            In a repo, save the file as <code>.claude/skills/&lt;name&gt;/SKILL.md</code>. Claude Code discovers skills that start with <code>name</code> and <code>description</code> frontmatter.
+            On claude.ai, add the file to a Project, or paste it into the chat for one session. The FEA skill has no frontmatter yet; pasting it still works.
+          </p>
+        </article>
+        <article class="step">
+          <div class="step-no">02 · ChatGPT</div>
+          <h3>Projects and custom GPTs</h3>
+          <p>
+            ChatGPT does not load <code>SKILL.md</code> folders. Paste the markdown into a Project’s instructions, a custom GPT’s instructions, or the start of a chat.
+            Tell it to follow the file for the rest of the thread.
+          </p>
+        </article>
+        <article class="step">
+          <div class="step-no">03 · Cursor</div>
+          <h3>Project or personal skills</h3>
+          <p>
+            Save it as <code>.cursor/skills/&lt;name&gt;/SKILL.md</code> in the project, or put it in your user skills directory. Open a new agent chat so the skill is picked up.
+            You can also attach the downloaded file in the chat.
+          </p>
+        </article>
+      </div>
+      <p class="note">
+        If a skill tells the agent to run a script, clone the GitHub repo linked on the card. This site vendors <code>SKILL.md</code> only, except the in-house PCB skill, which includes its <code>references/</code> and <code>examples/</code> in this repository.
+      </p>
+    </section>
+  </main>
+  <script>
+    import { initBrowse } from '../scripts/browse';
+    initBrowse();
+  </script>
+</Base>

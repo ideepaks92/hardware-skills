@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import SkillActions from '../../components/SkillActions.astro';
+import { loadSkills, originLabel, type Skill } from '../../lib/catalog';
+import { readSkillMarkdown, renderSkillBody } from '../../lib/markdown';
+
+export function getStaticPaths() {
+  return loadSkills().map((skill) => ({
+    params: { slug: skill.slug },
+    props: { skill },
+  }));
+}
+
+interface Props {
+  skill: Skill;
+}
+
+const { skill } = Astro.props;
+const source = readSkillMarkdown(skill);
+const rendered = renderSkillBody(skill, source);
+const description = skill.summary;
+---
+
+<Base title={skill.title} description={description}>
+  <main id="content" class="wrap detail">
+    <a class="back" href="/#catalog">Catalog</a>
+    <div class="card-top" style="margin-top: 16px">
+      <span class:list={['badge', skill.origin === 'community' && 'badge-community']}>{originLabel(skill.origin)}</span>
+      <div class="tag-row">
+        {skill.tags.map((tag) => (
+          <span class="tag">{tag}</span>
+        ))}
+      </div>
+    </div>
+    <h1>{skill.title}</h1>
+    <p class="detail-summary">{skill.summary}</p>
+    <div class="detail-meta">
+      <span>Author <a href={skill.authorUrl}>{skill.author}</a></span>
+      <span>License {skill.license}</span>
+      <span>Upstream name <code>{skill.upstreamName}</code></span>
+      <span><a href={skill.repoUrl}>Repository</a></span>
+    </div>
+    <SkillActions slug={skill.slug} githubUrl={skill.githubUrl} rawUrl={skill.rawUrl} />
+    {
+      skill.origin === 'community' && (
+        <p class="note">
+          The text below is the upstream <code>SKILL.md</code>, unmodified. Scripts, references, and tools stay in the
+          repository. Relative links open there.
+        </p>
+      )
+    }
+    {
+      skill.slug === 'pcb-design-review-release' && (
+        <p class="note">
+          The full skill folder, including <code>references/</code> and <code>examples/</code>, is in this repo at
+          <code>skills/pcb-design-review-release/</code>. The original repository is
+          <a href={skill.repoUrl}>AI-PCB-Design-Skill</a>.
+        </p>
+      )
+    }
+    {
+      skill.slug === 'fea' && (
+        <p class="note">
+          Canonical copy: <a href="https://github.com/ideepaks92/FEA-AI-Skill">github.com/ideepaks92/FEA-AI-Skill</a>.
+          The repository README is this same document. The local file is <code>skills/fea/SKILL.md</code>.
+        </p>
+      )
+    }
+    {rendered.hasFrontmatter && (
+      <p class="note">YAML frontmatter is omitted from the reading view and included when you copy or download.</p>
+    )}
+    <article class="sheet prose" set:html={rendered.html} />
+  </main>
+</Base>
