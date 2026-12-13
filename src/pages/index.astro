@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import SkillActions from '../components/SkillActions.astro';
+import SkillVisual from '../components/SkillVisual.astro';
 import { DISCIPLINES, loadSkills, originLabel, searchText } from '../lib/catalog';
 
 const skills = loadSkills();
@@ -73,6 +74,7 @@ const description =
             data-tags={skill.tags.join(',')}
             data-search={searchText(skill)}
           >
+            <SkillVisual slug={skill.slug} />
             <div class="card-top">
               <span class="badge">{originLabel(skill.origin)}</span>
               <div class="tag-row">
@@ -107,6 +109,7 @@ const description =
             data-tags={skill.tags.join(',')}
             data-search={searchText(skill)}
           >
+            <SkillVisual slug={skill.slug} />
             <div class="card-top">
               <span class="badge badge-community">{originLabel(skill.origin)}</span>
               <div class="tag-row">

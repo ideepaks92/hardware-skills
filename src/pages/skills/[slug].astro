@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SkillActions from '../../components/SkillActions.astro';
+import SkillVisual from '../../components/SkillVisual.astro';
 import { loadSkills, originLabel, type Skill } from '../../lib/catalog';
 import { readSkillMarkdown, renderSkillBody } from '../../lib/markdown';
 
@@ -33,6 +34,7 @@ const description = skill.summary;
       </div>
     </div>
     <h1>{skill.title}</h1>
+    <SkillVisual slug={skill.slug} size="detail" />
     <p class="detail-summary">{skill.summary}</p>
     <div class="detail-meta">
       <span>Author <a href={skill.authorUrl}>{skill.author}</a></span>

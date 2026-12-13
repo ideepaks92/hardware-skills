@@ -283,7 +283,7 @@ h1 {
   flex-direction: column;
   gap: 12px;
   min-height: 100%;
-  padding: 16px 16px 14px;
+  padding: 0 16px 14px;
   background: var(--paper-2);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -525,6 +525,138 @@ h1 {
 @media (max-width: 980px) {
   .hero, .catalog, .steps { grid-template-columns: 1fr 1fr; }
   .plate { justify-self: start; }
+}
+
+.skill-visual {
+  margin: 0 -16px 4px;
+  border-bottom: 1px solid var(--line);
+  background: #fbf8f2;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.skill-visual svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.skill-visual path:not([fill]) {
+  fill: none;
+}
+
+.skill-visual-lg {
+  margin: 16px 0 8px;
+  max-width: 720px;
+  border: 1px solid var(--line);
+}
+
+.skill-visual .anim {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.skill-visual.is-live .sv-draw {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: sv-draw 2.8s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-pop {
+  animation: sv-pop 2.8s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-wash {
+  animation: sv-wash 2.6s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-rise {
+  transform-origin: bottom;
+  animation: sv-rise 2.4s ease-out infinite;
+}
+
+.skill-visual.is-live .sv-flow {
+  stroke-dasharray: 5 7;
+  animation: sv-flow 1.1s linear infinite;
+}
+
+.skill-visual.is-live .sv-scan {
+  animation: sv-scan 2.2s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-layer {
+  animation: sv-layer 3.2s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-tile {
+  animation: sv-tile 2.8s ease-in-out infinite;
+}
+
+.skill-visual.is-live .sv-swing,
+.skill-visual.is-live .sv-reach {
+  transform-box: view-box;
+  animation: sv-swing 2.6s ease-in-out infinite;
+}
+
+.skill-visual[data-slug='mujoco-spec-editing'] .sv-swing { transform-origin: 130px 70px; }
+.skill-visual[data-slug='lerobot'] .sv-swing { transform-origin: 180px 130px; }
+.skill-visual[data-slug='isaaclab-manipulation'] .sv-reach { transform-origin: 110px 60px; }
+
+.d1 { animation-delay: 0.25s; }
+.d2 { animation-delay: 0.5s; }
+.d3 { animation-delay: 0.75s; }
+.d4 { animation-delay: 1s; }
+.d5 { animation-delay: 1.25s; }
+
+@keyframes sv-draw {
+  0% { stroke-dashoffset: 100; }
+  70% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes sv-pop {
+  0%, 45% { opacity: 0; transform: scale(0.7); }
+  62%, 100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sv-wash {
+  0%, 15% { opacity: 0; }
+  55%, 100% { opacity: 0.9; }
+}
+
+@keyframes sv-rise {
+  0% { transform: scaleY(0.08); }
+  65%, 100% { transform: scaleY(1); }
+}
+
+@keyframes sv-flow {
+  to { stroke-dashoffset: -24; }
+}
+
+@keyframes sv-scan {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(32px); }
+}
+
+@keyframes sv-layer {
+  0% { opacity: 0; }
+  16% { opacity: 1; }
+  82% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes sv-tile {
+  0%, 100% { opacity: 0; }
+  40%, 70% { opacity: 0.55; }
+}
+
+@keyframes sv-swing {
+  0%, 100% { transform: rotate(-16deg); }
+  50% { transform: rotate(20deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-visual .anim { animation: none !important; }
 }
 
 @media (max-width: 720px) {
