@@ -1,0 +1,512 @@
+{
+  "disciplines": [
+    "PCB",
+    "Mechanical",
+    "FEA",
+    "CAD",
+    "Manufacturing",
+    "Embedded",
+    "Robotics",
+    "Simulation",
+    "Test",
+    "GD&T",
+    "Datasheets"
+  ],
+  "skills": [
+    {
+      "slug": "pcb-design-review-release",
+      "title": "PCB design review and release",
+      "summary": "Design, revise, independently review, and release printed circuit boards and electronic assemblies, from KiCad through fabrication and first-article checks.",
+      "tags": [
+        "PCB",
+        "Manufacturing",
+        "Test"
+      ],
+      "origin": "in-house",
+      "author": "Deepak",
+      "authorUrl": "https://meche.ai",
+      "license": "Owner's work",
+      "githubUrl": "https://github.com/ideepaks92/AI-PCB-Design-Skill/blob/main/skills/pcb-design-review-release/SKILL.md",
+      "repoUrl": "https://github.com/ideepaks92/AI-PCB-Design-Skill",
+      "rawUrl": "https://raw.githubusercontent.com/ideepaks92/AI-PCB-Design-Skill/main/skills/pcb-design-review-release/SKILL.md",
+      "sourceDirUrl": "https://github.com/ideepaks92/AI-PCB-Design-Skill/blob/main/skills/pcb-design-review-release/",
+      "markdownPath": "skills/pcb-design-review-release/SKILL.md",
+      "upstreamName": "pcb-design-review-release"
+    },
+    {
+      "slug": "fea",
+      "title": "FEA skills (general), v1",
+      "summary": "A playbook for structural, modal, buckling, thermal, dynamic, and fatigue screening. Agree the method and the mesh before anything runs.",
+      "tags": [
+        "FEA",
+        "Simulation"
+      ],
+      "origin": "in-house",
+      "author": "Deepak",
+      "authorUrl": "https://meche.ai",
+      "license": "Owner's work",
+      "githubUrl": "https://github.com/ideepaks92/FEA-AI-Skill",
+      "repoUrl": "https://github.com/ideepaks92/FEA-AI-Skill",
+      "rawUrl": "https://raw.githubusercontent.com/ideepaks92/FEA-AI-Skill/main/README.md",
+      "sourceDirUrl": "https://github.com/ideepaks92/FEA-AI-Skill/blob/main/",
+      "markdownPath": "skills/fea/SKILL.md",
+      "upstreamName": "FEA skills (general), v1"
+    },
+    {
+      "slug": "kicad-design-review",
+      "title": "KiCad design review",
+      "summary": "Reviews KiCad schematics, layouts, Gerbers, footprints, and netlists, and reports findings with a confidence label and an evidence source.",
+      "tags": [
+        "PCB",
+        "Test"
+      ],
+      "origin": "community",
+      "author": "Andrew Klofas",
+      "authorUrl": "https://github.com/aklofas",
+      "license": "MIT",
+      "githubUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/kicad/SKILL.md",
+      "repoUrl": "https://github.com/aklofas/kicad-happy",
+      "rawUrl": "https://raw.githubusercontent.com/aklofas/kicad-happy/main/skills/kicad/SKILL.md",
+      "sourceDirUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/kicad/",
+      "markdownPath": "community/kicad-design-review/SKILL.md",
+      "upstreamName": "kicad"
+    },
+    {
+      "slug": "datasheet-reader",
+      "title": "Datasheet extraction",
+      "summary": "Pulls pinouts, electrical characteristics, peripherals, and features out of component datasheet PDFs for schematic and layout work.",
+      "tags": [
+        "Datasheets",
+        "PCB"
+      ],
+      "origin": "community",
+      "author": "Andrew Klofas",
+      "authorUrl": "https://github.com/aklofas",
+      "license": "MIT",
+      "githubUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/datasheets/SKILL.md",
+      "repoUrl": "https://github.com/aklofas/kicad-happy",
+      "rawUrl": "https://raw.githubusercontent.com/aklofas/kicad-happy/main/skills/datasheets/SKILL.md",
+      "sourceDirUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/datasheets/",
+      "markdownPath": "community/datasheet-reader/SKILL.md",
+      "upstreamName": "datasheets"
+    },
+    {
+      "slug": "spice-simulation",
+      "title": "SPICE simulation",
+      "summary": "Runs SPICE on subcircuits found in a KiCad schematic: filters, dividers, op-amp gain, LC resonance, and crystal load capacitance.",
+      "tags": [
+        "Simulation",
+        "PCB"
+      ],
+      "origin": "community",
+      "author": "Andrew Klofas",
+      "authorUrl": "https://github.com/aklofas",
+      "license": "MIT",
+      "githubUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/spice/SKILL.md",
+      "repoUrl": "https://github.com/aklofas/kicad-happy",
+      "rawUrl": "https://raw.githubusercontent.com/aklofas/kicad-happy/main/skills/spice/SKILL.md",
+      "sourceDirUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/spice/",
+      "markdownPath": "community/spice-simulation/SKILL.md",
+      "upstreamName": "spice"
+    },
+    {
+      "slug": "emc-precompliance",
+      "title": "EMC pre-compliance",
+      "summary": "Checks a KiCad board for EMC risk: ground, decoupling, I/O filtering, switching harmonics, clocks, pair skew, and board-edge radiation.",
+      "tags": [
+        "PCB",
+        "Test"
+      ],
+      "origin": "community",
+      "author": "Andrew Klofas",
+      "authorUrl": "https://github.com/aklofas",
+      "license": "MIT",
+      "githubUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/emc/SKILL.md",
+      "repoUrl": "https://github.com/aklofas/kicad-happy",
+      "rawUrl": "https://raw.githubusercontent.com/aklofas/kicad-happy/main/skills/emc/SKILL.md",
+      "sourceDirUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/emc/",
+      "markdownPath": "community/emc-precompliance/SKILL.md",
+      "upstreamName": "emc"
+    },
+    {
+      "slug": "jlcpcb-fab",
+      "title": "JLCPCB fab and assembly",
+      "summary": "Prepares a KiCad board for JLCPCB fabrication and assembly: BOM, CPL, basic versus extended parts, and assembly constraints.",
+      "tags": [
+        "Manufacturing",
+        "PCB"
+      ],
+      "origin": "community",
+      "author": "Andrew Klofas",
+      "authorUrl": "https://github.com/aklofas",
+      "license": "MIT",
+      "githubUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/jlcpcb/SKILL.md",
+      "repoUrl": "https://github.com/aklofas/kicad-happy",
+      "rawUrl": "https://raw.githubusercontent.com/aklofas/kicad-happy/main/skills/jlcpcb/SKILL.md",
+      "sourceDirUrl": "https://github.com/aklofas/kicad-happy/blob/main/skills/jlcpcb/",
+      "markdownPath": "community/jlcpcb-fab/SKILL.md",
+      "upstreamName": "jlcpcb"
+    },
+    {
+      "slug": "kicad-pcb-layout",
+      "title": "KiCad board design",
+      "summary": "Designs and reviews native KiCad boards and schematics: parts, placement, routing, ERC, DRC, fab review, and manufacturing export.",
+      "tags": [
+        "PCB",
+        "CAD"
+      ],
+      "origin": "community",
+      "author": "Thompson Labs LLC",
+      "authorUrl": "https://github.com/earthtojake",
+      "license": "MIT",
+      "githubUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/pcb/SKILL.md",
+      "repoUrl": "https://github.com/earthtojake/text-to-cad",
+      "rawUrl": "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/pcb/SKILL.md",
+      "sourceDirUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/pcb/",
+      "markdownPath": "community/kicad-pcb-layout/SKILL.md",
+      "upstreamName": "pcb"
+    },
+    {
+      "slug": "build123d-cad",
+      "title": "build123d CAD",
+      "summary": "Models parametric parts, assemblies, mechanisms, and flat profiles in build123d, then measures them and checks whether they can be made.",
+      "tags": [
+        "CAD",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Thompson Labs LLC",
+      "authorUrl": "https://github.com/earthtojake",
+      "license": "MIT",
+      "githubUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/cad/SKILL.md",
+      "repoUrl": "https://github.com/earthtojake/text-to-cad",
+      "rawUrl": "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/cad/SKILL.md",
+      "sourceDirUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/cad/",
+      "markdownPath": "community/build123d-cad/SKILL.md",
+      "upstreamName": "cad"
+    },
+    {
+      "slug": "engineering-drawing",
+      "title": "Engineering drawings",
+      "summary": "Projects a PDF engineering drawing from the 3D model, with dimensioned orthographic views, hole callouts, notes, and a title block.",
+      "tags": [
+        "Mechanical",
+        "GD&T"
+      ],
+      "origin": "community",
+      "author": "Thompson Labs LLC",
+      "authorUrl": "https://github.com/earthtojake",
+      "license": "MIT",
+      "githubUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/engineering-drawing/SKILL.md",
+      "repoUrl": "https://github.com/earthtojake/text-to-cad",
+      "rawUrl": "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/engineering-drawing/SKILL.md",
+      "sourceDirUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/engineering-drawing/",
+      "markdownPath": "community/engineering-drawing/SKILL.md",
+      "upstreamName": "engineering-drawing"
+    },
+    {
+      "slug": "text-to-cad-fea",
+      "title": "Linear static FEA",
+      "summary": "Checks whether a part or a bonded assembly is strong enough under its loads, as a linear static stress study.",
+      "tags": [
+        "FEA",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "Thompson Labs LLC",
+      "authorUrl": "https://github.com/earthtojake",
+      "license": "MIT",
+      "githubUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/fea/SKILL.md",
+      "repoUrl": "https://github.com/earthtojake/text-to-cad",
+      "rawUrl": "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/fea/SKILL.md",
+      "sourceDirUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/fea/",
+      "markdownPath": "community/text-to-cad-fea/SKILL.md",
+      "upstreamName": "fea"
+    },
+    {
+      "slug": "print3d-prep",
+      "title": "3D print slicing",
+      "summary": "Slices an STL, 3MF, or OBJ into G-code with OrcaSlicer, and can hand a Bambu Lab job to the printer's own app.",
+      "tags": [
+        "Manufacturing"
+      ],
+      "origin": "community",
+      "author": "Thompson Labs LLC",
+      "authorUrl": "https://github.com/earthtojake",
+      "license": "MIT",
+      "githubUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/SKILL.md",
+      "repoUrl": "https://github.com/earthtojake/text-to-cad",
+      "rawUrl": "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/print3d/SKILL.md",
+      "sourceDirUrl": "https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/",
+      "markdownPath": "community/print3d-prep/SKILL.md",
+      "upstreamName": "print3d"
+    },
+    {
+      "slug": "cadquery",
+      "title": "CadQuery",
+      "summary": "Builds, checks, and exports parametric CadQuery models: parts, sketches, assemblies, and files for printing or machining.",
+      "tags": [
+        "CAD",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Kerry Hatcher",
+      "authorUrl": "https://github.com/kerryhatcher",
+      "license": "MIT",
+      "githubUrl": "https://github.com/kerryhatcher/cad-skills/blob/main/skills/cadquery/SKILL.md",
+      "repoUrl": "https://github.com/kerryhatcher/cad-skills",
+      "rawUrl": "https://raw.githubusercontent.com/kerryhatcher/cad-skills/main/skills/cadquery/SKILL.md",
+      "sourceDirUrl": "https://github.com/kerryhatcher/cad-skills/blob/main/skills/cadquery/",
+      "markdownPath": "community/cadquery/SKILL.md",
+      "upstreamName": "cadquery"
+    },
+    {
+      "slug": "structural-analysis",
+      "title": "Structural FEA for parts",
+      "summary": "Estimates stress, deflection, and safety factor for a part, including layer adhesion when the part is FDM printed.",
+      "tags": [
+        "FEA",
+        "Simulation",
+        "Manufacturing"
+      ],
+      "origin": "community",
+      "author": "Kerry Hatcher",
+      "authorUrl": "https://github.com/kerryhatcher",
+      "license": "MIT",
+      "githubUrl": "https://github.com/kerryhatcher/cad-skills/blob/main/skills/structural-analysis/SKILL.md",
+      "repoUrl": "https://github.com/kerryhatcher/cad-skills",
+      "rawUrl": "https://raw.githubusercontent.com/kerryhatcher/cad-skills/main/skills/structural-analysis/SKILL.md",
+      "sourceDirUrl": "https://github.com/kerryhatcher/cad-skills/blob/main/skills/structural-analysis/",
+      "markdownPath": "community/structural-analysis/SKILL.md",
+      "upstreamName": "structural-analysis"
+    },
+    {
+      "slug": "quick-fea",
+      "title": "Quick FEA",
+      "summary": "Meshes a STEP part and runs a short linear-static and modal study, then checks the result against a hand calculation.",
+      "tags": [
+        "FEA",
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/quick-fea/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/quick-fea/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/quick-fea/",
+      "markdownPath": "community/quick-fea/SKILL.md",
+      "upstreamName": "quick-fea"
+    },
+    {
+      "slug": "dfm-review",
+      "title": "DFM and DFA review",
+      "summary": "Reviews a part or assembly for CNC, sheet metal, molding, casting, and 3D printing, and flags rule breaks and cost drivers.",
+      "tags": [
+        "Manufacturing",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/dfm-review/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/dfm-review/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/dfm-review/",
+      "markdownPath": "community/dfm-review/SKILL.md",
+      "upstreamName": "dfm-review"
+    },
+    {
+      "slug": "drawing-gdt-review",
+      "title": "Drawing and GD&T review",
+      "summary": "Audits a mechanical drawing for dimensioning errors, datum problems, and GD&T that does not match ASME Y14.5 or ISO GPS.",
+      "tags": [
+        "GD&T",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/drawing-gdt-review/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/drawing-gdt-review/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/drawing-gdt-review/",
+      "markdownPath": "community/drawing-gdt-review/SKILL.md",
+      "upstreamName": "drawing-gdt-review"
+    },
+    {
+      "slug": "tolerance-stackup",
+      "title": "Tolerance stack-up",
+      "summary": "Runs worst-case, RSS, and Monte Carlo stack-ups on a dimension chain, then ranks contributors against a gap spec.",
+      "tags": [
+        "GD&T",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/tolerance-stackup/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/tolerance-stackup/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/tolerance-stackup/",
+      "markdownPath": "community/tolerance-stackup/SKILL.md",
+      "upstreamName": "tolerance-stackup"
+    },
+    {
+      "slug": "material-selection",
+      "title": "Material selection",
+      "summary": "Selects materials with the Ashby method: translate the job into a performance index, screen, rank, and justify a shortlist.",
+      "tags": [
+        "Mechanical",
+        "Manufacturing"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/material-selection/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/material-selection/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/material-selection/",
+      "markdownPath": "community/material-selection/SKILL.md",
+      "upstreamName": "material-selection"
+    },
+    {
+      "slug": "cfd-simulation-setup",
+      "title": "CFD simulation setup",
+      "summary": "Sets up, runs, diagnoses, and reports an OpenFOAM case from a plain-language description of the flow.",
+      "tags": [
+        "Simulation"
+      ],
+      "origin": "community",
+      "author": "Amir Barati Farimani",
+      "authorUrl": "https://github.com/BaratiLab",
+      "license": "MIT",
+      "githubUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/cfd-simulation-setup/SKILL.md",
+      "repoUrl": "https://github.com/BaratiLab/mechanical-engineering-skills",
+      "rawUrl": "https://raw.githubusercontent.com/BaratiLab/mechanical-engineering-skills/main/skills/cfd-simulation-setup/SKILL.md",
+      "sourceDirUrl": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/cfd-simulation-setup/",
+      "markdownPath": "community/cfd-simulation-setup/SKILL.md",
+      "upstreamName": "cfd-simulation-setup"
+    },
+    {
+      "slug": "freecad-user",
+      "title": "FreeCAD modeling",
+      "summary": "Guides FreeCAD modeling and workbench choice, including PartDesign, Sketcher, TechDraw, and the topological naming problem.",
+      "tags": [
+        "CAD",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "FreeCAD Skills Contributors",
+      "authorUrl": "https://github.com/glotoff",
+      "license": "MIT",
+      "githubUrl": "https://github.com/glotoff/freecad-skills/blob/main/skills/freecad-user/SKILL.md",
+      "repoUrl": "https://github.com/glotoff/freecad-skills",
+      "rawUrl": "https://raw.githubusercontent.com/glotoff/freecad-skills/main/skills/freecad-user/SKILL.md",
+      "sourceDirUrl": "https://github.com/glotoff/freecad-skills/blob/main/skills/freecad-user/",
+      "markdownPath": "community/freecad-user/SKILL.md",
+      "upstreamName": "freecad-user"
+    },
+    {
+      "slug": "openscad",
+      "title": "OpenSCAD",
+      "summary": "Writes OpenSCAD models, checks them from several camera angles, and exports STL for 3D printing.",
+      "tags": [
+        "CAD",
+        "Manufacturing"
+      ],
+      "origin": "community",
+      "author": "mitsuhiko",
+      "authorUrl": "https://github.com/mitsuhiko",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/mitsuhiko/agent-stuff/blob/main/skills/openscad/SKILL.md",
+      "repoUrl": "https://github.com/mitsuhiko/agent-stuff",
+      "rawUrl": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/openscad/SKILL.md",
+      "sourceDirUrl": "https://github.com/mitsuhiko/agent-stuff/blob/main/skills/openscad/",
+      "markdownPath": "community/openscad/SKILL.md",
+      "upstreamName": "openscad"
+    },
+    {
+      "slug": "low-power-iot",
+      "title": "Low-power IoT hardware",
+      "summary": "Designs and reviews battery-powered and mixed-signal hardware: power budget, schematic, layout, and bring-up for KiCad or EasyEDA.",
+      "tags": [
+        "Embedded",
+        "PCB"
+      ],
+      "origin": "community",
+      "author": "Huixin",
+      "authorUrl": "https://github.com/donghuixin",
+      "license": "MIT",
+      "githubUrl": "https://github.com/donghuixin/low-power-iot-hardware-design/blob/main/SKILL.md",
+      "repoUrl": "https://github.com/donghuixin/low-power-iot-hardware-design",
+      "rawUrl": "https://raw.githubusercontent.com/donghuixin/low-power-iot-hardware-design/main/SKILL.md",
+      "sourceDirUrl": "https://github.com/donghuixin/low-power-iot-hardware-design/blob/main/",
+      "markdownPath": "community/low-power-iot/SKILL.md",
+      "upstreamName": "low-power-iot-hardware-design"
+    },
+    {
+      "slug": "mujoco-spec-editing",
+      "title": "MuJoCo mechanism models",
+      "summary": "Builds and tunes MuJoCo models: bodies, joints, actuators, collision, and contact, so a mechanism can be simulated before it is built.",
+      "tags": [
+        "Robotics",
+        "Simulation",
+        "Mechanical"
+      ],
+      "origin": "community",
+      "author": "Google DeepMind",
+      "authorUrl": "https://github.com/google-deepmind",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/google-deepmind/mujoco/blob/main/doc/skills/spec_editing/SKILL.md",
+      "repoUrl": "https://github.com/google-deepmind/mujoco",
+      "rawUrl": "https://raw.githubusercontent.com/google-deepmind/mujoco/main/doc/skills/spec_editing/SKILL.md",
+      "sourceDirUrl": "https://github.com/google-deepmind/mujoco/blob/main/doc/skills/spec_editing/",
+      "markdownPath": "community/mujoco-spec-editing/SKILL.md",
+      "upstreamName": "mujoco-spec-editing"
+    },
+    {
+      "slug": "ros2",
+      "title": "ROS 2",
+      "summary": "Writes ROS 2 nodes, launch files, and QoS so sensors, motors, and Nav2 talk to each other without silent connection failures.",
+      "tags": [
+        "Robotics",
+        "Embedded"
+      ],
+      "origin": "community",
+      "author": "robotics-agent-skills contributors",
+      "authorUrl": "https://github.com/arpitg1304",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/ros2/SKILL.md",
+      "repoUrl": "https://github.com/arpitg1304/robotics-agent-skills",
+      "rawUrl": "https://raw.githubusercontent.com/arpitg1304/robotics-agent-skills/main/skills/ros2/SKILL.md",
+      "sourceDirUrl": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/ros2/",
+      "markdownPath": "community/ros2/SKILL.md",
+      "upstreamName": "ros2"
+    },
+    {
+      "slug": "lerobot",
+      "title": "LeRobot arm bring-up",
+      "summary": "Brings up a LeRobot arm, including SO-101: motors, calibration, teleop, dataset recording, training, and deployment on the real robot.",
+      "tags": [
+        "Robotics",
+        "Embedded"
+      ],
+      "origin": "community",
+      "author": "robotics-agent-skills contributors",
+      "authorUrl": "https://github.com/arpitg1304",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/lerobot/SKILL.md",
+      "repoUrl": "https://github.com/arpitg1304/robotics-agent-skills",
+      "rawUrl": "https://raw.githubusercontent.com/arpitg1304/robotics-agent-skills/main/skills/lerobot/SKILL.md",
+      "sourceDirUrl": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/lerobot/",
+      "markdownPath": "community/lerobot/SKILL.md",
+      "upstreamName": "lerobot"
+    }
+  ]
+}

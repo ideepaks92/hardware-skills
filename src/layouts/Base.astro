@@ -1,0 +1,61 @@
+---
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/outfit';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const fullTitle = title === 'Hardware AI Skills' ? title : `${title} · Hardware AI Skills`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f4f0e6" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{fullTitle}</title>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <svg class="mark" viewBox="0 0 36 36" aria-hidden="true">
+            <circle cx="18" cy="18" r="12.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+            <path d="M18 4.5v27M4.5 18h27" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <rect x="14.5" y="14.5" width="7" height="7" fill="none" stroke="#c4622d" stroke-width="1.4" />
+          </svg>
+          <span>
+            <span class="brand-name">Hardware AI Skills</span>
+            <span class="brand-by">by meche.ai</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="/#catalog">Catalog</a>
+          <a href="/#how-to">How to use</a>
+          <a href="https://meche.ai">meche.ai</a>
+        </nav>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Hardware AI Skills by <a href="https://meche.ai">meche.ai</a>. In-house skills are Deepak’s. Community skills stay under their authors’ licenses.</p>
+        <p><a href="https://github.com/ideepaks92/hardware-skills">Source on GitHub</a></p>
+      </div>
+    </footer>
+    <script>
+      import { bindCopyButtons } from '../scripts/copy';
+      bindCopyButtons();
+    </script>
+  </body>
+</html>

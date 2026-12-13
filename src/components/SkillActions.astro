@@ -1,0 +1,15 @@
+---
+interface Props {
+  slug: string;
+  githubUrl: string;
+  rawUrl: string;
+}
+
+const { slug, githubUrl, rawUrl } = Astro.props;
+---
+
+<div class="actions" data-actions data-slug={slug} data-raw={rawUrl}>
+  <button type="button" class="btn btn-primary" data-copy aria-live="polite">Copy markdown</button>
+  <a class="btn" href={githubUrl} target="_blank" rel="noreferrer">View on GitHub</a>
+  <a class="btn" href={`/md/${slug}.md`} download="SKILL.md">Download .md</a>
+</div>
