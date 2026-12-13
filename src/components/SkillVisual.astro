@@ -1,0 +1,15 @@
+---
+import { sceneInner } from '../visuals/scenes';
+
+interface Props {
+  slug: string;
+  size?: 'card' | 'detail';
+}
+
+const { slug, size = 'card' } = Astro.props;
+const markup = sceneInner(slug);
+---
+
+<figure class:list={['skill-visual', size === 'detail' && 'skill-visual-lg']} data-visual data-slug={slug}>
+  <svg viewBox="0 0 320 180" role="presentation" set:html={markup} />
+</figure>
